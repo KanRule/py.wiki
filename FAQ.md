@@ -45,6 +45,6 @@ https://github.com/wekan/wekan.py/commit/e5c6da5a3919158d8164ae1e0b4a8567da71249
 * https://hacks.mozilla.org/2018/03/how-to-write-css-that-works-in-every-browser-even-the-old-ones/
 * https://minicss.org/
 
-## Other: Haxe
+## Haxe
 
 * http://paulfitz.github.io/2014/12/04/haxe.html
