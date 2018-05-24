@@ -52,3 +52,7 @@ https://github.com/wekan/wekan.py/commit/e5c6da5a3919158d8164ae1e0b4a8567da71249
 ## Haxe
 
 * http://paulfitz.github.io/2014/12/04/haxe.html
+
+## Ideas
+
+* Is there possibility to have frontend in webbrowser that works with Javascript turned off in browser? With only CSS animations and POST requests etc?
