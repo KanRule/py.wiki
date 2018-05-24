@@ -37,6 +37,10 @@ https://github.com/wekan/wekan.py/commit/e5c6da5a3919158d8164ae1e0b4a8567da71249
 * https://mithril.js.org for lightweight frontend Javascript, that uses REST API
 * https://developers.google.com/web/progressive-web-apps/
 
+## JS
+
+* https://mithril.js.org/
+
 ## CSS
 
 * https://matwrites.com/bulma-css-framework-for-2018/
