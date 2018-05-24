@@ -8,7 +8,7 @@ Started 2018-05-19, may take maybe 1-2 years, or sooner, depends on contributors
 
 ## Will original Wekan still be developed?
 
-Yes, Meteor version will be where main development happens, and it will be developed. Wekan in Python and Rust is still non-existing vaporware. Only if some day Python or Rust version reaches point where it has all features of original Wekan on all current platforms supported by original Wekan, with existing migrations of every possible previous version of Wekan, migrating can be discussed. And as long as someone still uses original Wekan that many companies have integrated to their own internal systems in many ways, Meteor version will exist. There is no valid reason to stop development of original Meteor version of Wekan.
+Yes, Meteor version will be where main development happens, and it will be developed. Wekan in Python is still non-existing vaporware. Only if some day Python version reaches point where it has all features of original Wekan on all current platforms supported by original Wekan, with existing migrations of every possible previous version of Wekan, migrating can be discussed. And as long as someone still uses original Wekan that many companies have integrated to their own internal systems in many ways, Meteor version will exist. There is no valid reason to stop development of original Meteor version of Wekan.
 
 ## First commit in wekan.py 2018-05-21
 
